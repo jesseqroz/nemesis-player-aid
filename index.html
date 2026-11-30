@@ -6,7 +6,7 @@
 <title>Nemesis: Resumo de Regras (PT-BR) | Player Aid</title>
 <meta name="description" content="Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="version" content="0.1.0.0">
+<meta name="version" content="0.2.0.0">
 <link rel="canonical" href="https://jesseqroz.github.io/nemesis-player-aid/">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1623">
@@ -19,12 +19,18 @@
 <meta property="og:title" content="Nemesis: Resumo de Regras (PT-BR) | Player Aid">
 <meta property="og:description" content="Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.">
 <meta property="og:url" content="https://jesseqroz.github.io/nemesis-player-aid/">
-<meta property="og:image" content="https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.png">
+<meta property="og:image" content="https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logotipo de Nemesis — Resumo de Regras (PT-BR)">
+<meta property="og:image:alt" content="Arte de Nemesis: uma Intrusora com garras e cauda erguidas, sobre o logotipo NEMESIS em letras brancas">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Nemesis Player Aid","inLanguage":"pt-BR","url":"https://jesseqroz.github.io/nemesis-player-aid/"},{"@type":"TechArticle","headline":"Nemesis: Resumo de Regras (PT-BR)","name":"Nemesis: Resumo de Regras (PT-BR) | Player Aid","description":"Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.","inLanguage":"pt-BR","dateModified":"2026-11-30","version":"0.1.0.0","isAccessibleForFree":true,"url":"https://jesseqroz.github.io/nemesis-player-aid/","image":"https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.png","about":{"@type":"Game","name":"Nemesis","publisher":{"@type":"Organization","name":"Awaken Realms"}}}]}</script>
+<meta name="twitter:title" content="Nemesis: Resumo de Regras (PT-BR) | Player Aid">
+<meta name="twitter:description" content="Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.">
+<meta name="twitter:image" content="https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="Arte de Nemesis: uma Intrusora com garras e cauda erguidas, sobre o logotipo NEMESIS em letras brancas">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Nemesis Player Aid","inLanguage":"pt-BR","url":"https://jesseqroz.github.io/nemesis-player-aid/"},{"@type":"TechArticle","headline":"Nemesis: Resumo de Regras (PT-BR)","name":"Nemesis: Resumo de Regras (PT-BR) | Player Aid","description":"Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.","inLanguage":"pt-BR","dateModified":"2026-11-30","version":"0.2.0.0","isAccessibleForFree":true,"url":"https://jesseqroz.github.io/nemesis-player-aid/","image":"https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg","about":{"@type":"Game","name":"Nemesis","publisher":{"@type":"Organization","name":"Awaken Realms"}}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
@@ -36,7 +42,7 @@
   --sans: Roboto, Arial, "Helvetica Neue", system-ui, sans-serif;
   --mono: "Roboto Mono", ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
   --bg: #f4f6f9; --fg: #14202e; --muted: #56606d; --line: #d3d9e1; --bar: #ffffff; --bar-line: #1f7fb8;
-  --mark: #ffe066; --flash: #ffd84d66; --acc2: #1f7fb8;
+  --mark: #ffe066; --mark-ink: inherit; --mark-cur: #ffab1a; --flash: #ffd84d66; --acc2: #1f7fb8;
   --tone: #1f7fb8; --tone-ink: #125a86; --tone-bg: #eef5fb; --tone-line: #bcd8ec;
   color-scheme: light;
 }
@@ -48,7 +54,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0b111b; --fg: #dde5ee; --muted: #93a0b0; --line: #243246; --bar: #0e1623; --bar-line: #46b8f0;
-    --mark: #8a6d00; --flash: #8a6d0088; --acc2: #46b8f0; color-scheme: dark;
+    --mark: #c9a227; --mark-ink: #15130c; --mark-cur: #ffd24a; --flash: #8a6d0088; --acc2: #46b8f0; color-scheme: dark;
   }
   :root:not([data-theme="light"]) .tone-blue   { --tone: #46b8f0; --tone-ink: #7fd0f7; --tone-bg: #0d1a2a; --tone-line: #1c3b58; }
   :root:not([data-theme="light"]) .tone-green  { --tone: #4cc27a; --tone-ink: #7fdca2; --tone-bg: #0d1d17; --tone-line: #1d4430; }
@@ -59,7 +65,7 @@
 }
 :root[data-theme="dark"] {
   --bg: #0b111b; --fg: #dde5ee; --muted: #93a0b0; --line: #243246; --bar: #0e1623; --bar-line: #46b8f0;
-  --mark: #8a6d00; --flash: #8a6d0088; --acc2: #46b8f0; color-scheme: dark;
+  --mark: #c9a227; --mark-ink: #15130c; --mark-cur: #ffd24a; --flash: #8a6d0088; --acc2: #46b8f0; color-scheme: dark;
 }
 :root[data-theme="dark"] .tone-blue   { --tone: #46b8f0; --tone-ink: #7fd0f7; --tone-bg: #0d1a2a; --tone-line: #1c3b58; }
 :root[data-theme="dark"] .tone-green  { --tone: #4cc27a; --tone-ink: #7fdca2; --tone-bg: #0d1d17; --tone-line: #1d4430; }
@@ -96,23 +102,24 @@ h2, h3, h4, h5 { font-weight: 700; }
 /* search: prominent field with shortcut hint, counter "current / total", previous / next and clear */
 /* full header height, a single divider on the left */
 .search { position: relative; flex: 1; min-width: 0; display: flex; align-items: center; gap: .15rem;
-  padding: 0 .3rem 0 2.4rem; border: 0; border-left: 1px solid var(--line); border-radius: 0; background: transparent; transition: background-color .15s; }
+  padding: 0 .3rem 0 2.9rem; border: 0; border-left: 1px solid var(--line); border-radius: 0; background: transparent; transition: background-color .15s; }
 .search:hover { background: color-mix(in srgb, var(--fg) 4%, transparent); }
 .search:focus-within { background: color-mix(in srgb, var(--bar-line) 10%, transparent); }
-.s-ic { position: absolute; left: .85rem; width: 1rem; height: 1rem; color: var(--muted); pointer-events: none; }
+.s-ic { position: absolute; left: .85rem; width: 1.3rem; height: 1.3rem; color: var(--muted); pointer-events: none; }
 .search:focus-within .s-ic { color: var(--bar-line); }
-.search input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: var(--fg); font: inherit; font-size: .95rem; font-weight: 700; }
+.search input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: var(--fg); font: inherit; font-size: 1.12rem; font-weight: 700; }
 .search input:focus-visible { outline: none; }
 .search input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
 .search input::placeholder { color: var(--muted); font-weight: 400; }
 .s-kbd { font: 500 .72rem/1.4 var(--mono, monospace); color: var(--muted); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 .38rem; margin-right: .4rem; }
-/* previous / next / clear: one joined group (no gap), bordered, small radius; dividers only between visible buttons */
+/* previous / next: one joined group (no gap); clear: its own group; bordered, small radius; dividers only between visible buttons */
 .s-act { flex: none; display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.s-act + .s-act { margin-left: .4rem; }
 .s-act:not(:has(.s-btn:not([hidden]))) { display: none; }
-.s-btn { flex: none; width: 1.9rem; height: 1.75rem; padding: 0; border: 0; border-radius: 0; display: inline-flex; align-items: center; justify-content: center;
+.s-btn { flex: none; width: 2.4rem; height: 2.2rem; padding: 0; border: 0; border-radius: 0; display: inline-flex; align-items: center; justify-content: center;
   background: transparent; color: var(--muted); }
 .s-btn:not([hidden]) ~ .s-btn:not([hidden]) { border-left: 1px solid var(--line); }
-.s-btn svg { width: 1rem; height: 1rem; }
+.s-btn svg { width: 1.15rem; height: 1.15rem; }
 .s-btn:hover { background: color-mix(in srgb, var(--fg) 10%, transparent); color: var(--fg); }
 .s-btn:focus-visible { outline: 2px solid var(--bar-line); outline-offset: -2px; }
 .blk.cur-hit { outline: 2px solid var(--tone); outline-offset: 4px; border-radius: 4px; }
@@ -127,23 +134,22 @@ main:focus { outline: none; }
 
 /* ---------- index (table of contents) ---------- */
 .toc { position: sticky; top: var(--bar-h); flex: 0 0 var(--toc-w); width: var(--toc-w); max-height: calc(100vh - var(--bar-h)); overflow: auto;
-  padding: 0 var(--toc-pr) 2rem var(--toc-pl); font-size: .9rem; scrollbar-width: none; overscroll-behavior: contain; }
+  padding: 0 var(--toc-pr) 2rem var(--toc-pl); font-size: 1rem; scrollbar-width: none; overscroll-behavior: contain; }
 .toc ul { list-style: none; margin: 0; padding: 0; }
 .toc li[hidden] { display: none; }
 .toc-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: .4rem; padding: .7rem .2rem .45rem .45rem;
   background: var(--bg); }
 .toc-title { flex: 1; font-size: .72rem; font-weight: 500; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
 .toc-tool { font-size: .72rem; padding: .1rem .45rem; border-radius: 999px; color: var(--muted); }
-.toc-x { display: none; font-size: 1.1rem; line-height: 1; padding: 0 .5rem .1rem; }
 .toc a { color: var(--fg); text-decoration: none; }
 .toc .row { display: flex; align-items: center; border-radius: 6px; }
 .toc .row > a { flex: 1; min-width: 0; display: flex; align-items: center; gap: .5rem; padding: .32rem .45rem; border-radius: 6px; }
-.toc .lbl { flex: 1; min-width: 0; line-height: 1.3; }
+.toc .lbl { flex: 1; min-width: 0; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .toc .cnt { flex: none; font-size: .7rem; font-weight: 500; color: var(--muted); background: var(--line); border-radius: 999px; padding: 0 .4rem; line-height: 1.5; }
 .toc .cnt:empty { display: none; }
 .toc .chev { flex: none; width: 1.7rem; height: 1.7rem; display: grid; place-items: center; padding: 0; border: 0; border-radius: 6px; color: var(--muted); }
 .toc .chev svg { width: .85rem; height: .85rem; transition: transform .15s; }
-.toc .chev[aria-expanded="true"] svg { transform: rotate(90deg); }
+.toc .chev[aria-expanded="true"] svg { transform: rotate(180deg); }
 .toc .chev:hover, .toc .row > a:hover { background: color-mix(in srgb, var(--fg) 7%, transparent); }
 /* chapters */
 .toc li.t1 { margin: .1rem 0; }
@@ -154,14 +160,14 @@ main:focus { outline: none; }
 /* sections: nested list with a guide line in the chapter colour */
 .toc ul.l2 { display: none; margin: .15rem 0 .35rem 1.05rem; padding-left: .55rem; border-left: 1px solid color-mix(in srgb, var(--tone) 35%, transparent); }
 .toc li.t1.open > ul.l2 { display: block; }
-.toc li.t2 > .row > a { font-size: .84rem; color: var(--muted); padding: .22rem .45rem; position: relative; }
+.toc li.t2 > .row > a { font-size: .94rem; color: var(--muted); padding: .22rem .45rem; position: relative; }
 .toc li.t2 > .row > a[aria-current] { color: var(--tone-ink); font-weight: 500; }
 .toc li.t2 > .row > a[aria-current]::before { content: ""; position: absolute; left: calc(-.55rem - 1.5px); top: .3rem; bottom: .3rem; width: 2px; border-radius: 2px; background: var(--tone); }
 .toc li.t2 .chev { width: 1.45rem; height: 1.45rem; }
 /* sub-sections (room groups and rooms) */
 .toc ul.l3 { display: none; margin: .05rem 0 .3rem .6rem; }
 .toc li.t2.open > ul.l3 { display: block; }
-.toc li.t3 > a { display: flex; align-items: center; gap: .45rem; font-size: .8rem; color: var(--muted); padding: .16rem .45rem; border-radius: 5px; }
+.toc li.t3 > a { display: flex; align-items: center; gap: .45rem; font-size: .9rem; color: var(--muted); padding: .16rem .45rem; border-radius: 5px; }
 .toc li.t3 > a:hover { background: color-mix(in srgb, var(--fg) 7%, transparent); }
 .toc li.t3 > a[aria-current] { color: var(--tone-ink); font-weight: 500; }
 .toc li.t3.grp > a { font-size: .68rem; letter-spacing: .07em; text-transform: uppercase; margin-top: .3rem; }
@@ -258,10 +264,29 @@ a.gl { text-decoration: underline dashed color-mix(in srgb, var(--tone) 70%, tra
 a.gl:hover { text-decoration-style: solid; text-decoration-color: var(--tone); }
 a.xref { color: var(--tone-ink); text-decoration: none; font-weight: 700; }
 a.xref:hover { text-decoration: underline; }
-mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; }
+mark { background: var(--mark); color: var(--mark-ink); border-radius: 2px; padding: 0 1px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* current result (Enter / ▲ ▼): a stronger tone sweeps over its matches from left to right */
+.blk.cur-hit mark { background: linear-gradient(var(--mark-cur), var(--mark-cur)) no-repeat 0 0 / 100% 100%, var(--mark); color: #15130c;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--mark-cur) 70%, #000); animation: mark-sweep .45s cubic-bezier(.3, .7, .3, 1) both; }
+.blk.cur-hit mark:nth-of-type(2) { animation-delay: .06s; } .blk.cur-hit mark:nth-of-type(3) { animation-delay: .12s; } .blk.cur-hit mark:nth-of-type(n+4) { animation-delay: .18s; }
+@keyframes mark-sweep { from { background-size: 0% 100%, auto; } to { background-size: 100% 100%, auto; } }
+@media (prefers-reduced-motion: reduce) { .blk.cur-hit mark { animation: none; } }
 
 .back { position: fixed; right: 1rem; bottom: 1rem; z-index: 30; background: var(--bar); border: 1px solid var(--bar-line); box-shadow: 0 2px 8px #0003; padding: .35rem .7rem; }
 .empty { color: var(--muted); font-style: italic; }
+/* search without results */
+.empty-state { max-width: 30rem; margin: 3rem auto; padding: 2rem 1.5rem 1.75rem; text-align: center; color: var(--muted);
+  border: 1px dashed var(--line); border-radius: 8px; background: color-mix(in srgb, var(--fg) 3%, transparent); }
+.es-ic { width: 2.75rem; height: 2.75rem; color: var(--tone); opacity: .85; margin-bottom: .5rem; }
+.es-title { margin: 0 0 .35rem; font-size: 1.2rem; font-weight: 700; color: var(--fg); }
+.es-text { margin: 0 0 1rem; }
+.es-text b { color: var(--fg); word-break: break-word; }
+.es-tips { list-style: none; margin: 0 0 1.25rem; padding: 0; font-size: .9rem; line-height: 1.6; }
+.es-btn { padding: .45rem 1rem; border-radius: 4px; font-weight: 600; }
+.es-btn:hover { background: color-mix(in srgb, var(--fg) 8%, transparent); }
+.loose-note { margin: 0 0 1rem; padding: .45rem .75rem; border-left: 3px solid var(--mark); border-radius: 0 4px 4px 0;
+  background: color-mix(in srgb, var(--mark) 12%, transparent); color: var(--muted); font-size: .9rem; }
+.loose-note b { color: var(--fg); }
 footer { margin-top: 2rem; font-size: .8rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .6rem; }
 [hidden] { display: none !important; }
 
@@ -279,7 +304,6 @@ footer { margin-top: 2rem; font-size: .8rem; color: var(--muted); border-top: 1p
   .toc { position: fixed; top: 0; left: 0; bottom: 0; z-index: 40; width: min(85vw, 20rem); max-height: none; padding-left: .7rem; background: var(--bg);
     transform: translateX(-105%); visibility: hidden; transition: transform .2s ease, visibility 0s .2s; box-shadow: 4px 0 24px #0006; }
   .toc.open { transform: none; visibility: visible; transition: transform .2s ease; }
-  .toc-x { display: inline-block; }
   .toc-backdrop { display: block; position: fixed; inset: 0; z-index: 39; background: #0007; }
   .toc-backdrop[hidden] { display: none; }
   /* no side menu: the chapters span the whole width */
@@ -290,7 +314,7 @@ footer { margin-top: 2rem; font-size: .8rem; color: var(--muted); border-top: 1p
 @media (max-width: 520px) {
   .logo img { height: 1.15rem; }
   .s-kbd { display: none; }
-  .search { padding-left: 2rem; }
+  .search { padding-left: 2.35rem; }
   .s-ic { left: .65rem; }
 }
 @media print {
@@ -410,25 +434,26 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     <a class="logo" href="#" title="Início"><img class="logo-dark" src="assets/nemesis-logotype-i.png" alt="Nemesis" width="600" height="111" fetchpriority="high"><img class="logo-light" src="assets/nemesis-logotype-o.png" alt="Nemesis" width="600" height="111" fetchpriority="high"></a>
   </div>
   <div class="bar-r">
-    <div class="search" role="search"><svg class="s-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input id="q" type="search" placeholder="Buscar regra, Ação, Cômodo, ícone…" autocomplete="off" aria-label="Buscar regra"><kbd class="s-kbd" title="Atalho para buscar">/</kbd><span id="count" class="sr-only" aria-live="polite"></span><span class="s-act"><button type="button" id="qprev" class="s-btn" title="Resultado anterior (Shift+Enter)" aria-label="Resultado anterior" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg></button><button type="button" id="qnext" class="s-btn" title="Próximo resultado (Enter)" aria-label="Próximo resultado" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" id="qclear" class="s-btn" title="Limpar busca (Esc)" aria-label="Limpar busca" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></span></div>
+    <div class="search" role="search"><svg class="s-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input id="q" type="search" placeholder="Buscar regra, Ação, Cômodo, ícone…" autocomplete="off" aria-label="Buscar regra"><kbd class="s-kbd" title="Atalho para buscar">/</kbd><span id="count" class="sr-only" aria-live="polite"></span><span class="s-act"><button type="button" id="qprev" class="s-btn" title="Resultado anterior (Shift+Enter)" aria-label="Resultado anterior" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg></button><button type="button" id="qnext" class="s-btn" title="Próximo resultado (Enter)" aria-label="Próximo resultado" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></span><span class="s-act"><button type="button" id="qclear" class="s-btn" title="Limpar busca (Esc)" aria-label="Limpar busca" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></span></div>
   </div>
 </header>
 <div class="wrap">
   <div class="toc-backdrop" id="tocbackdrop" hidden></div>
   <nav id="toc" class="toc" aria-label="Índice">
-    <div class="toc-head"><span class="toc-title">Player Aid</span><button type="button" id="toccollapse" class="toc-tool" title="Recolher tudo">Recolher</button><button type="button" id="tocclose" class="toc-tool toc-x" aria-label="Fechar índice">×</button></div>
-    <ul class="l1"><li class="t1 tone-blue"><div class="row"><a href="#ordem-da-rodada"><span class="dot" aria-hidden="true"></span><span class="lbl">Ordem da Rodada</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ordem da Rodada"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#1-fase-do-jogador"><span class="lbl">1. Fase do Jogador</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#2-fase-de-evento"><span class="lbl">2. Fase de Evento</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-blue"><div class="row"><a href="#momentos-criticos"><span class="dot" aria-hidden="true"></span><span class="lbl">Momentos Críticos</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Momentos Críticos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#primeiro-encontro"><span class="lbl">Primeiro Encontro</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#primeiro-personagem-a-morrer"><span class="lbl">Primeiro Personagem a Morrer</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#trilha-de-tempo"><span class="lbl">Trilha de Tempo</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#trilha-de-autodestruicao"><span class="lbl">Trilha de Autodestruição</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-blue"><div class="row"><a href="#acoes"><span class="dot" aria-hidden="true"></span><span class="lbl">Ações</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ações"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#acoes-basicas"><span class="lbl">Ações Básicas</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#acoes-das-cartas-de-acao"><span class="lbl">Ações das Cartas de Ação</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#acoes-das-cartas-de-item"><span class="lbl">Ações das Cartas de Item</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#acoes-das-pecas-de-comodos"><span class="lbl">Ações das Peças de Cômodos</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ações das Peças de Cômodos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l3"><li class="t3 grp"><a href="#comodos-basicos-1"><span class="lbl">Cômodos Básicos “1”</span><span class="cnt"></span></a></li><li class="t3"><a href="#area-de-evacuacao-a-b"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Área de Evacuação A/B</span><span class="cnt"></span></a></li><li class="t3"><a href="#arsenal"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Arsenal</span><span class="cnt"></span></a></li><li class="t3"><a href="#deposito"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Depósito</span><span class="cnt"></span></a></li><li class="t3"><a href="#gerador"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Gerador</span><span class="cnt"></span></a></li><li class="t3"><a href="#laboratorio"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Laboratório</span><span class="cnt"></span></a></li><li class="t3"><a href="#ninho"><span class="sq room-none" aria-hidden="true"></span><span class="lbl">Ninho</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-de-cirurgia"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Sala de Cirurgia</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-de-emergencia"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Sala de Emergência</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-do-comunicador"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Sala do Comunicador</span><span class="cnt"></span></a></li><li class="t3"><a href="#sistema-de-controle-de-incendio"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Sistema de Controle de Incêndio</span><span class="cnt"></span></a></li><li class="t3 grp"><a href="#comodos-adicionais-2"><span class="lbl">Cômodos Adicionais “2”</span><span class="cnt"></span></a></li><li class="t3"><a href="#banheiro-com-ducha"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Banheiro com Ducha</span><span class="cnt"></span></a></li><li class="t3"><a href="#cabines"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Cabines</span><span class="cnt"></span></a></li><li class="t3"><a href="#casa-de-maquinas"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Casa de Máquinas</span><span class="cnt"></span></a></li><li class="t3"><a href="#centro-de-comando"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Centro de Comando</span><span class="cnt"></span></a></li><li class="t3"><a href="#comodo-coberto-por-gosma"><span class="sq room-none" aria-hidden="true"></span><span class="lbl">Cômodo Coberto por Gosma</span><span class="cnt"></span></a></li><li class="t3"><a href="#controle-de-vedacao"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Controle de Vedação</span><span class="cnt"></span></a></li><li class="t3"><a href="#refeitorio"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Refeitório</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-de-monitoramento"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Sala de Monitoramento</span><span class="cnt"></span></a></li><li class="t3"><a href="#sistema-de-controle-da-escotilha"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Sistema de Controle da Escotilha</span><span class="cnt"></span></a></li><li class="t3 grp"><a href="#comodos-especiais"><span class="lbl">Cômodos Especiais</span><span class="cnt"></span></a></li><li class="t3"><a href="#cockpit"><span class="sq room-special" aria-hidden="true"></span><span class="lbl">Cockpit</span><span class="cnt"></span></a></li><li class="t3"><a href="#hibernatorio"><span class="sq room-special" aria-hidden="true"></span><span class="lbl">Hibernatório</span><span class="cnt"></span></a></li><li class="t3"><a href="#motores-01-02-e-03"><span class="sq room-special" aria-hidden="true"></span><span class="lbl">Motores “01”, “02” e “03”</span><span class="cnt"></span></a></li></ul></li></ul></li><li class="t1 tone-blue"><div class="row"><a href="#rolagem-de-ruido"><span class="dot" aria-hidden="true"></span><span class="lbl">Rolagem de Ruído</span><span class="cnt"></span></a></div></li><li class="t1 tone-blue"><div class="row"><a href="#encontro"><span class="dot" aria-hidden="true"></span><span class="lbl">Encontro</span><span class="cnt"></span></a></div></li><li class="t1 tone-red"><div class="row"><a href="#combate"><span class="dot" aria-hidden="true"></span><span class="lbl">Combate</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Combate"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#atirar"><span class="lbl">Atirar</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#corpo-a-corpo"><span class="lbl">Corpo-a-Corpo</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-red"><div class="row"><a href="#dano-a-intrusora"><span class="dot" aria-hidden="true"></span><span class="lbl">Dano à Intrusora</span><span class="cnt"></span></a></div></li><li class="t1 tone-red"><div class="row"><a href="#ataque-de-intrusora"><span class="dot" aria-hidden="true"></span><span class="lbl">Ataque de Intrusora</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ataque de Intrusora"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t3"><a href="#infestacao"><span class="lbl">Infestação</span><span class="cnt"></span></a></li></ul></li><li class="t1 tone-orange"><div class="row"><a href="#fichas-de-exploracao-e-marcadores"><span class="dot" aria-hidden="true"></span><span class="lbl">Fichas de Exploração e Marcadores</span><span class="cnt"></span></a></div></li><li class="t1 tone-orange"><div class="row"><a href="#outras-regras-gerais"><span class="dot" aria-hidden="true"></span><span class="lbl">Outras Regras Gerais</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Outras Regras Gerais"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#deslocamento-de-intrusora"><span class="lbl">Deslocamento de Intrusora</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#atacando-jogadores"><span class="lbl">Atacando Jogadores</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#ferimentos-e-morte-de-personagem"><span class="lbl">Ferimentos e Morte de Personagem</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#cartas-de-contaminacao"><span class="lbl">Cartas de Contaminação</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#cartas-de-fraqueza-das-intrusoras"><span class="lbl">Cartas de Fraqueza das Intrusoras</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#itens-objetos-maos-e-inventario"><span class="lbl">Itens, Objetos, Mãos e Inventário</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#itens-construidos"><span class="lbl">Itens Construídos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#itens-de-busca"><span class="lbl">Itens de Busca</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#procurar"><span class="lbl">Procurar</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-orange"><div class="row"><a href="#fim-de-jogo-e-verificacao-de-vitoria"><span class="dot" aria-hidden="true"></span><span class="lbl">Fim de Jogo e Verificação de Vitória</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Fim de Jogo e Verificação de Vitória"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#fim-de-jogo"><span class="lbl">Fim de Jogo</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#verificacao-de-vitoria"><span class="lbl">Verificação de Vitória</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-green"><div class="row"><a href="#preparacao"><span class="dot" aria-hidden="true"></span><span class="lbl">Preparação</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Preparação"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#1-comodos"><span class="lbl">1. Cômodos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#2-motor-e-coordenadas"><span class="lbl">2. Motor e Coordenadas</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#3-capsulas-de-fuga"><span class="lbl">3. Cápsulas de Fuga</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#4-trilhas"><span class="lbl">4. Trilhas</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#5-intrusoras"><span class="lbl">5. Intrusoras</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#6-baralhos"><span class="lbl">6. Baralhos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#7-componentes-gerais"><span class="lbl">7. Componentes Gerais</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#8-cartas-de-ajuda-e-inventario"><span class="lbl">8. Cartas de Ajuda e Inventário</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#9-objetivos"><span class="lbl">9. Objetivos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#10-alistamento-de-personagem"><span class="lbl">10. Alistamento de Personagem</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#11-finalizacao"><span class="lbl">11. Finalização</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#objetivos-do-jogador"><span class="lbl">Objetivos do Jogador</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Objetivos do Jogador"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l3"><li class="t3"><a href="#lembretes-rapidos-dos-objetivos"><span class="lbl">Lembretes Rápidos dos Objetivos</span><span class="cnt"></span></a></li></ul></li></ul></li><li class="t1 tone-green"><div class="row"><a href="#modalidades"><span class="dot" aria-hidden="true"></span><span class="lbl">Modalidades</span><span class="cnt"></span></a></div></li><li class="t1 tone-green"><div class="row"><a href="#jogar-com-intrusoras"><span class="dot" aria-hidden="true"></span><span class="lbl">Jogar com Intrusoras</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Jogar com Intrusoras"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t3"><a href="#fase-do-jogador"><span class="lbl">Fase do Jogador</span><span class="cnt"></span></a></li><li class="t3"><a href="#acoes-do-jogador-intrusora"><span class="lbl">Ações do Jogador Intrusora</span><span class="cnt"></span></a></li><li class="t3"><a href="#fase-de-evento"><span class="lbl">Fase de Evento</span><span class="cnt"></span></a></li></ul></li></ul>
+    <div class="toc-head"><span class="toc-title">Player Aid</span><button type="button" id="toccollapse" class="toc-tool" title="Recolher todos">Recolher</button></div>
+    <ul class="l1"><li class="t1 tone-blue"><div class="row"><a href="#ordem-da-rodada" title="Ordem da Rodada"><span class="dot" aria-hidden="true"></span><span class="lbl">Ordem da Rodada</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ordem da Rodada"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#1-fase-do-jogador" title="1. Fase do Jogador"><span class="lbl">1. Fase do Jogador</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#2-fase-de-evento" title="2. Fase de Evento"><span class="lbl">2. Fase de Evento</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-blue"><div class="row"><a href="#momentos-criticos" title="Momentos Críticos"><span class="dot" aria-hidden="true"></span><span class="lbl">Momentos Críticos</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Momentos Críticos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#primeiro-encontro" title="Primeiro Encontro"><span class="lbl">Primeiro Encontro</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#primeiro-personagem-a-morrer" title="Primeiro Personagem a Morrer"><span class="lbl">Primeiro Personagem a Morrer</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#trilha-de-tempo" title="Trilha de Tempo"><span class="lbl">Trilha de Tempo</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#trilha-de-autodestruicao" title="Trilha de Autodestruição"><span class="lbl">Trilha de Autodestruição</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-blue"><div class="row"><a href="#acoes" title="Ações"><span class="dot" aria-hidden="true"></span><span class="lbl">Ações</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ações"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#acoes-basicas" title="Ações Básicas"><span class="lbl">Ações Básicas</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#acoes-das-cartas-de-acao" title="Ações das Cartas de Ação"><span class="lbl">Ações das Cartas de Ação</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#acoes-das-cartas-de-item" title="Ações das Cartas de Item"><span class="lbl">Ações das Cartas de Item</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#acoes-das-pecas-de-comodos" title="Ações das Peças de Cômodos"><span class="lbl">Ações das Peças de Cômodos</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ações das Peças de Cômodos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l3"><li class="t3 grp"><a href="#comodos-basicos-1" title="Cômodos Básicos “1”"><span class="lbl">Cômodos Básicos “1”</span><span class="cnt"></span></a></li><li class="t3"><a href="#area-de-evacuacao-a-b" title="Área de Evacuação A/B"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Área de Evacuação A/B</span><span class="cnt"></span></a></li><li class="t3"><a href="#arsenal" title="Arsenal"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Arsenal</span><span class="cnt"></span></a></li><li class="t3"><a href="#deposito" title="Depósito"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Depósito</span><span class="cnt"></span></a></li><li class="t3"><a href="#gerador" title="Gerador"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Gerador</span><span class="cnt"></span></a></li><li class="t3"><a href="#laboratorio" title="Laboratório"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Laboratório</span><span class="cnt"></span></a></li><li class="t3"><a href="#ninho" title="Ninho"><span class="sq room-none" aria-hidden="true"></span><span class="lbl">Ninho</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-de-cirurgia" title="Sala de Cirurgia"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Sala de Cirurgia</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-de-emergencia" title="Sala de Emergência"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Sala de Emergência</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-do-comunicador" title="Sala do Comunicador"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Sala do Comunicador</span><span class="cnt"></span></a></li><li class="t3"><a href="#sistema-de-controle-de-incendio" title="Sistema de Controle de Incêndio"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Sistema de Controle de Incêndio</span><span class="cnt"></span></a></li><li class="t3 grp"><a href="#comodos-adicionais-2" title="Cômodos Adicionais “2”"><span class="lbl">Cômodos Adicionais “2”</span><span class="cnt"></span></a></li><li class="t3"><a href="#banheiro-com-ducha" title="Banheiro com Ducha"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Banheiro com Ducha</span><span class="cnt"></span></a></li><li class="t3"><a href="#cabines" title="Cabines"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Cabines</span><span class="cnt"></span></a></li><li class="t3"><a href="#casa-de-maquinas" title="Casa de Máquinas"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Casa de Máquinas</span><span class="cnt"></span></a></li><li class="t3"><a href="#centro-de-comando" title="Centro de Comando"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Centro de Comando</span><span class="cnt"></span></a></li><li class="t3"><a href="#comodo-coberto-por-gosma" title="Cômodo Coberto por Gosma"><span class="sq room-none" aria-hidden="true"></span><span class="lbl">Cômodo Coberto por Gosma</span><span class="cnt"></span></a></li><li class="t3"><a href="#controle-de-vedacao" title="Controle de Vedação"><span class="sq room-yellow" aria-hidden="true"></span><span class="lbl">Controle de Vedação</span><span class="cnt"></span></a></li><li class="t3"><a href="#refeitorio" title="Refeitório"><span class="sq room-green" aria-hidden="true"></span><span class="lbl">Refeitório</span><span class="cnt"></span></a></li><li class="t3"><a href="#sala-de-monitoramento" title="Sala de Monitoramento"><span class="sq room-red" aria-hidden="true"></span><span class="lbl">Sala de Monitoramento</span><span class="cnt"></span></a></li><li class="t3"><a href="#sistema-de-controle-da-escotilha" title="Sistema de Controle da Escotilha"><span class="sq room-white" aria-hidden="true"></span><span class="lbl">Sistema de Controle da Escotilha</span><span class="cnt"></span></a></li><li class="t3 grp"><a href="#comodos-especiais" title="Cômodos Especiais"><span class="lbl">Cômodos Especiais</span><span class="cnt"></span></a></li><li class="t3"><a href="#cockpit" title="Cockpit"><span class="sq room-special" aria-hidden="true"></span><span class="lbl">Cockpit</span><span class="cnt"></span></a></li><li class="t3"><a href="#hibernatorio" title="Hibernatório"><span class="sq room-special" aria-hidden="true"></span><span class="lbl">Hibernatório</span><span class="cnt"></span></a></li><li class="t3"><a href="#motores-01-02-e-03" title="Motores “01”, “02” e “03”"><span class="sq room-special" aria-hidden="true"></span><span class="lbl">Motores “01”, “02” e “03”</span><span class="cnt"></span></a></li></ul></li></ul></li><li class="t1 tone-blue"><div class="row"><a href="#rolagem-de-ruido" title="Rolagem de Ruído"><span class="dot" aria-hidden="true"></span><span class="lbl">Rolagem de Ruído</span><span class="cnt"></span></a></div></li><li class="t1 tone-blue"><div class="row"><a href="#encontro" title="Encontro"><span class="dot" aria-hidden="true"></span><span class="lbl">Encontro</span><span class="cnt"></span></a></div></li><li class="t1 tone-red"><div class="row"><a href="#combate" title="Combate"><span class="dot" aria-hidden="true"></span><span class="lbl">Combate</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Combate"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#atirar" title="Atirar"><span class="lbl">Atirar</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#corpo-a-corpo" title="Corpo-a-Corpo"><span class="lbl">Corpo-a-Corpo</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-red"><div class="row"><a href="#dano-a-intrusora" title="Dano à Intrusora"><span class="dot" aria-hidden="true"></span><span class="lbl">Dano à Intrusora</span><span class="cnt"></span></a></div></li><li class="t1 tone-red"><div class="row"><a href="#ataque-de-intrusora" title="Ataque de Intrusora"><span class="dot" aria-hidden="true"></span><span class="lbl">Ataque de Intrusora</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Ataque de Intrusora"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t3"><a href="#infestacao" title="Infestação"><span class="lbl">Infestação</span><span class="cnt"></span></a></li></ul></li><li class="t1 tone-orange"><div class="row"><a href="#fichas-de-exploracao-e-marcadores" title="Fichas de Exploração e Marcadores"><span class="dot" aria-hidden="true"></span><span class="lbl">Fichas de Exploração e Marcadores</span><span class="cnt"></span></a></div></li><li class="t1 tone-orange"><div class="row"><a href="#outras-regras-gerais" title="Outras Regras Gerais"><span class="dot" aria-hidden="true"></span><span class="lbl">Outras Regras Gerais</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Outras Regras Gerais"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#deslocamento-de-intrusora" title="Deslocamento de Intrusora"><span class="lbl">Deslocamento de Intrusora</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#atacando-jogadores" title="Atacando Jogadores"><span class="lbl">Atacando Jogadores</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#ferimentos-e-morte-de-personagem" title="Ferimentos e Morte de Personagem"><span class="lbl">Ferimentos e Morte de Personagem</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#cartas-de-contaminacao" title="Cartas de Contaminação"><span class="lbl">Cartas de Contaminação</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#cartas-de-fraqueza-das-intrusoras" title="Cartas de Fraqueza das Intrusoras"><span class="lbl">Cartas de Fraqueza das Intrusoras</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#itens-objetos-maos-e-inventario" title="Itens, Objetos, Mãos e Inventário"><span class="lbl">Itens, Objetos, Mãos e Inventário</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#itens-construidos" title="Itens Construídos"><span class="lbl">Itens Construídos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#itens-de-busca" title="Itens de Busca"><span class="lbl">Itens de Busca</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#procurar" title="Procurar"><span class="lbl">Procurar</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-orange"><div class="row"><a href="#fim-de-jogo-e-verificacao-de-vitoria" title="Fim de Jogo e Verificação de Vitória"><span class="dot" aria-hidden="true"></span><span class="lbl">Fim de Jogo e Verificação de Vitória</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Fim de Jogo e Verificação de Vitória"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#fim-de-jogo" title="Fim de Jogo"><span class="lbl">Fim de Jogo</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#verificacao-de-vitoria" title="Verificação de Vitória"><span class="lbl">Verificação de Vitória</span><span class="cnt"></span></a></div></li></ul></li><li class="t1 tone-green"><div class="row"><a href="#preparacao" title="Preparação"><span class="dot" aria-hidden="true"></span><span class="lbl">Preparação</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Preparação"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t2"><div class="row"><a href="#1-comodos" title="1. Cômodos"><span class="lbl">1. Cômodos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#2-motor-e-coordenadas" title="2. Motor e Coordenadas"><span class="lbl">2. Motor e Coordenadas</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#3-capsulas-de-fuga" title="3. Cápsulas de Fuga"><span class="lbl">3. Cápsulas de Fuga</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#4-trilhas" title="4. Trilhas"><span class="lbl">4. Trilhas</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#5-intrusoras" title="5. Intrusoras"><span class="lbl">5. Intrusoras</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#6-baralhos" title="6. Baralhos"><span class="lbl">6. Baralhos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#7-componentes-gerais" title="7. Componentes Gerais"><span class="lbl">7. Componentes Gerais</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#8-cartas-de-ajuda-e-inventario" title="8. Cartas de Ajuda e Inventário"><span class="lbl">8. Cartas de Ajuda e Inventário</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#9-objetivos" title="9. Objetivos"><span class="lbl">9. Objetivos</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#10-alistamento-de-personagem" title="10. Alistamento de Personagem"><span class="lbl">10. Alistamento de Personagem</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#11-finalizacao" title="11. Finalização"><span class="lbl">11. Finalização</span><span class="cnt"></span></a></div></li><li class="t2"><div class="row"><a href="#objetivos-do-jogador" title="Objetivos do Jogador"><span class="lbl">Objetivos do Jogador</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Objetivos do Jogador"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l3"><li class="t3"><a href="#lembretes-rapidos-dos-objetivos" title="Lembretes Rápidos dos Objetivos"><span class="lbl">Lembretes Rápidos dos Objetivos</span><span class="cnt"></span></a></li></ul></li></ul></li><li class="t1 tone-green"><div class="row"><a href="#modalidades" title="Modalidades"><span class="dot" aria-hidden="true"></span><span class="lbl">Modalidades</span><span class="cnt"></span></a></div></li><li class="t1 tone-green"><div class="row"><a href="#jogar-com-intrusoras" title="Jogar com Intrusoras"><span class="dot" aria-hidden="true"></span><span class="lbl">Jogar com Intrusoras</span><span class="cnt"></span></a><button class="chev" type="button" aria-expanded="false" aria-label="Expandir Jogar com Intrusoras"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="l2"><li class="t3"><a href="#fase-do-jogador" title="Fase do Jogador"><span class="lbl">Fase do Jogador</span><span class="cnt"></span></a></li><li class="t3"><a href="#acoes-do-jogador-intrusora" title="Ações do Jogador Intrusora"><span class="lbl">Ações do Jogador Intrusora</span><span class="cnt"></span></a></li><li class="t3"><a href="#fase-de-evento" title="Fase de Evento"><span class="lbl">Fase de Evento</span><span class="cnt"></span></a></li></ul></li></ul>
     <hr class="toc-sep">
     <div class="toc-prefs">
       <div class="pref"><span class="pref-l">Texto</span><button type="button" id="fsm" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><button type="button" id="fsp" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button></div>
       <div class="pref"><span class="pref-l">Tema</span><button type="button" id="theme" title="Tema" aria-label="Alternar tema"></button></div>
-      <p class="app-version" title="Versão do player aid">v0.1.0.0</p>
+      <p class="app-version" title="Versão do player aid">v0.2.0.0</p>
     </div>
   </nav>
   <main id="conteudo" tabindex="-1">
     <h1 class="sr-only">Nemesis: Resumo de Regras (PT-BR)</h1>
     <div class="logo-m"><img class="logo-dark" src="assets/nemesis-logotype-i.png" alt="Nemesis" width="600" height="111"><img class="logo-light" src="assets/nemesis-logotype-o.png" alt="Nemesis" width="600" height="111"></div>
     <noscript><p class="empty">A busca, o índice e o tema precisam de JavaScript; as regras abaixo podem ser lidas normalmente.</p></noscript>
+    <p class="loose-note" id="loose" role="status" hidden></p>
 <section class="sec tone-blue">
 <h2 id="ordem-da-rodada" data-l="1">ORDEM DA RODADA</h2>
 <h3 id="1-fase-do-jogador" data-l="2">1. FASE DO JOGADOR</h3>
@@ -737,7 +762,13 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
 <div class="blk" id="r-388" data-s="condicao de vitoria: o jogador que controla as intrusoras nao vence; o objetivo dele e impedir que qualquer outro jogador venca."><p class="body d0"><em>Condição de Vitória: o jogador que controla as Intrusoras não vence; o objetivo dele é impedir que qualquer outro jogador vença.</em></p></div>
 </section>
 
-    <p class="empty" id="empty" hidden>Nenhuma regra encontrada.</p>
+    <div class="empty-state" id="empty" role="status" hidden>
+      <svg class="es-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path><path d="m13.5 8.5-5 5"></path><path d="m8.5 8.5 5 5"></path></svg>
+      <p class="es-title">Nenhuma regra encontrada</p>
+      <p class="es-text">Nada corresponde a “<b id="empty-q"></b>”.</p>
+      <ul class="es-tips"><li>Confira a ortografia (acentos não fazem diferença).</li><li>Tente menos palavras ou um termo mais geral.</li></ul>
+      <button type="button" class="es-btn" id="empty-clear">Limpar busca</button>
+    </div>
   </main>
 </div>
 <button id="back" class="back" hidden title="Voltar ao ponto anterior">↩ voltar</button>
@@ -781,14 +812,13 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     else { toc.removeAttribute("role"); toc.removeAttribute("aria-modal"); }
     if (open) {
       const a = toc.querySelector("a[aria-current]"); if (a) keepVisible(a);
-      (a || $("#tocclose")).focus({ preventScroll: true });
+      (a || $("#toccollapse")).focus({ preventScroll: true });
     } else if (was && toc.contains(document.activeElement)) tocbtn.focus();
   };
   // back to a wide screen with the drawer open: close it (the index is a normal column again)
   matchMedia("(max-width: 900px)").addEventListener("change", (e) => { if (!e.matches && toc.classList.contains("open")) drawer(false); });
   tocbtn.onclick = () => drawer(!toc.classList.contains("open"));
   backdrop.onclick = () => drawer(false);
-  $("#tocclose").onclick = () => drawer(false);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && toc.classList.contains("open")) drawer(false); });
   toc.addEventListener("click", (e) => { if (e.target.closest("a") && narrow()) drawer(false); });
   // swipe anywhere on the screen: to the right opens the index, to the left closes it.
@@ -808,12 +838,32 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
   }, { passive: true });
 
   // ---- toc: expand / collapse ----
-  const setOpen = (li, open) => { li.classList.toggle("open", open); const b = li.querySelector(":scope > .row > .chev"); if (b) b.setAttribute("aria-expanded", open); };
+  const setOpen = (li, open) => {
+    li.classList.toggle("open", open);
+    const b = li.querySelector(":scope > .row > .chev");
+    if (b) { b.setAttribute("aria-expanded", open); b.setAttribute("aria-label", (open ? "Recolher " : "Expandir ") + li.querySelector(".lbl").textContent); }
+    syncCollapse();
+  };
+  // "Recolher" while any visible branch is open, otherwise "Expandir" (opens every visible branch)
+  const collapseBtn = $("#toccollapse");
+  const branches = () => $$(".toc li").filter(li => { const b = li.querySelector(":scope > .row > .chev"); return b && b.offsetParent !== null && !li.hidden; });
+  let syncQueued = false;
+  function syncCollapse() {
+    if (syncQueued) return; syncQueued = true;
+    queueMicrotask(() => {
+      syncQueued = false;
+      const any = branches().some(li => li.classList.contains("open"));
+      collapseBtn.textContent = any ? "Recolher" : "Expandir";
+      collapseBtn.title = any ? "Recolher todos" : "Expandir todos";
+      collapseBtn.dataset.mode = any ? "collapse" : "expand";
+    });
+  }
   toc.addEventListener("click", (e) => {
     const b = e.target.closest(".chev"); if (!b) return;
     const li = b.closest("li"); setOpen(li, !li.classList.contains("open"));
   });
-  $("#toccollapse").onclick = () => $$(".toc li.open").forEach(li => setOpen(li, false));
+  collapseBtn.onclick = () => { const open = collapseBtn.dataset.mode === "expand"; branches().forEach(li => setOpen(li, open)); };
+  syncCollapse();
   // keep an entry visible inside the scrolling index (without scrolling the page)
   const keepVisible = (a) => {
     const t = toc.getBoundingClientRect(), r = a.getBoundingClientRect(), head = toc.querySelector(".toc-head").offsetHeight;
@@ -898,7 +948,15 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
   const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const main = $("main"), blocks = $$(".blk"), nodes = $$("main h2, main h3, main h4, main h5, main .blk"), sections = $$("main section.sec, main .room-body");
   const original = new Map(blocks.map(b => [b, b.innerHTML]));
-  const q = $("#q"), count = $("#count"), empty = $("#empty");
+  const q = $("#q"), count = $("#count"), empty = $("#empty"), loose = $("#loose");
+  // wraps the [start, end) ranges of one text node in <mark>
+  function wrap(tn, ranges) {
+    const raw = tn.nodeValue; ranges.sort((a, b) => a[0] - b[0]);
+    const frag = document.createDocumentFragment(); let last = 0;
+    for (const [s, e] of ranges) { if (s < last) continue; frag.append(raw.slice(last, s)); const m = document.createElement("mark"); m.textContent = raw.slice(s, e); frag.append(m); last = e; }
+    frag.append(raw.slice(last)); tn.replaceWith(frag);
+  }
+  // every occurrence of every term, word by word
   function highlight(el, terms) {
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     const texts = []; while (walker.nextNode()) texts.push(walker.currentNode);
@@ -907,12 +965,37 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
       if (n.length !== raw.length) continue;
       const ranges = [];
       for (const t of terms) { let i = n.indexOf(t); while (i >= 0) { ranges.push([i, i + t.length]); i = n.indexOf(t, i + t.length); } }
-      if (!ranges.length) continue;
-      ranges.sort((a, b) => a[0] - b[0]);
-      const frag = document.createDocumentFragment(); let last = 0;
-      for (const [s, e] of ranges) { if (s < last) continue; frag.append(raw.slice(last, s)); const m = document.createElement("mark"); m.textContent = raw.slice(s, e); frag.append(m); last = e; }
-      frag.append(raw.slice(last)); tn.replaceWith(frag);
+      if (ranges.length) wrap(tn, ranges);
     }
+  }
+  // a phrase of 2+ words: each word (or its singular / plural form) at the start of a word, in order,
+  // separated only by spaces or punctuation (not by a line break)
+  const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const phraseRe = (words, flags) => new RegExp("(?<![a-z0-9])" + words.map(w => "(?:" + [...new Set([w, ...variants(w)])].map(reEsc).join("|") + ")[a-z0-9]*").join("[^a-z0-9\\n]+"), flags);
+  // highlights the whole phrase, also when it crosses links / bold; false if the visible text has no occurrence
+  function highlightPhrase(el, re) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    let str = "", lastLine = null; const map = []; // map[i] = [text node, offset], or null for a separator
+    const sep = (c) => { str += c; map.push(null); };
+    while (walker.nextNode()) {
+      const n = walker.currentNode;
+      if (n.nodeType === 1) { if (n.tagName === "IMG") sep(" "); continue; }
+      const line = n.parentElement.closest("p, li, h5, div");
+      if (line !== lastLine) { if (lastLine) sep("\n"); lastLine = line; }
+      const raw = n.nodeValue;
+      for (let i = 0; i < raw.length; i++) { const c = norm(raw[i]); str += c.length === 1 ? c : " "; map.push([n, i]); }
+    }
+    const per = new Map();
+    for (const m of str.matchAll(re)) {
+      for (let i = m.index; i < m.index + m[0].length; i++) {
+        const p = map[i]; if (!p) continue;
+        const list = per.get(p[0]) || []; const last = list[list.length - 1];
+        if (last && last[1] === p[1]) last[1]++; else list.push([p[1], p[1] + 1]);
+        per.set(p[0], list);
+      }
+    }
+    per.forEach((ranges, tn) => wrap(tn, ranges));
+    return per.size > 0;
   }
   let preSearchY = null;
   // singular / plural variants of a normalised search term; the term matches when any variant is in the text.
@@ -930,7 +1013,9 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     return [...v].filter(x => x.length > 1);
   }
   function runSearch() {
-    const terms = norm(q.value).split(/\s+/).filter(t => t.length > 1).map(variants);
+    // words of 2 letters ("de", "no", "do") count only when the search has nothing longer
+    const raw = norm(q.value).split(/\s+/).filter(t => t.length > 1);
+    const terms = (raw.some(t => t.length > 2) ? raw.filter(t => t.length > 2) : raw).map(variants);
     const has = (text) => (vs) => vs.some(x => text.includes(x));
     blocks.forEach(b => { if (b.innerHTML !== original.get(b)) b.innerHTML = original.get(b); });
     const url = new URL(location.href);
@@ -942,7 +1027,7 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
       $$(".toc li").forEach(li => { li.hidden = false; li.classList.remove("hit"); });
       $$(".toc .cnt").forEach(c => c.textContent = "");
       $$(".toc li.open").forEach(li => setOpen(li, false)); lastChapter = lastSection = lastActive = null;
-      count.textContent = ""; empty.hidden = true;
+      count.textContent = ""; empty.hidden = true; loose.hidden = true;
       // back to where the reader was: the active #hash, if any
       if (wasFiltered && location.hash) { const el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) el.scrollIntoView({ block: "start" }); }
       else if (wasFiltered && preSearchY != null) window.scrollTo(0, preSearchY);
@@ -951,14 +1036,24 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
       spy(); return;
     }
     if (preSearchY == null) preSearchY = window.scrollY; // where the reader was before filtering
+    // 2+ words: the exact phrase first; if it appears nowhere, every rule that has all the words (with a notice)
+    const words = norm(q.value).split(/[^a-z0-9]+/).filter(Boolean);
+    let phrase = words.length > 1 ? phraseRe(words, "") : null;
+    if (phrase && !blocks.some(b => phrase.test(b.dataset.s)) && !nodes.some(h => !h.classList.contains("blk") && phrase.test(norm(h.textContent)))) phrase = null;
+    const fallback = words.length > 1 && !phrase, phraseG = phrase && new RegExp(phrase.source, "g");
+    const match = phrase ? (text) => phrase.test(text) : (text) => terms.every(has(text));
     let hits = 0;
-    blocks.forEach(b => { const ok = terms.every(has(b.dataset.s)); b.hidden = !ok; if (ok) { hits++; highlight(b, terms.flat()); } });
+    blocks.forEach(b => {
+      const ok = match(b.dataset.s); b.hidden = !ok; if (!ok) return;
+      hits++;
+      if (!phrase || !highlightPhrase(b, phraseG)) highlight(b, terms.flat());
+    });
     // a heading stays visible if any block below it (until the next heading of same/higher level) is visible,
     // or if the heading text itself matches (then its whole section shows)
     const range = (i) => { const out = [], lvl = +nodes[i].dataset.l; for (let j = i + 1; j < nodes.length; j++) { const n = nodes[j]; if (!n.classList.contains("blk") && +n.dataset.l <= lvl) break; out.push(n); } return out; };
     const selfHit = new Set();
     nodes.forEach((h, i) => {
-      if (h.classList.contains("blk") || !terms.every(has(norm(h.textContent)))) return;
+      if (h.classList.contains("blk") || !match(norm(h.textContent))) return;
       selfHit.add(h);
       range(i).forEach(n => { if (n.classList.contains("blk") && n.hidden) { n.hidden = false; hits++; } });
     });
@@ -978,6 +1073,9 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     hitList = blocks.filter(b => !b.hidden && b.getClientRects().length); // rooms of a hidden colour do not count
     hits = hitList.length; cur = -1;
     empty.hidden = hits > 0;
+    if (!empty.hidden) $("#empty-q").textContent = q.value.trim();
+    loose.hidden = !(fallback && hits > 0);
+    if (!loose.hidden) { loose.textContent = ""; loose.append("Nenhuma ocorrência exata de “", Object.assign(document.createElement("b"), { textContent: q.value.trim() }), "” — mostrando as regras que têm todas as palavras."); }
     searchUI();
   }
   // ---- search bar: previous / next result, clear; the counter is read only by screen readers ----
@@ -995,7 +1093,7 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     if (!hitList.length) return;
     if (hitList[cur]) hitList[cur].classList.remove("cur-hit");
     cur = cur < 0 ? (delta > 0 ? 0 : hitList.length - 1) : (cur + delta + hitList.length) % hitList.length;
-    const b = hitList[cur]; b.classList.add("cur-hit");
+    const b = hitList[cur]; b.classList.remove("cur-hit"); void b.offsetWidth; b.classList.add("cur-hit"); // restart the highlight sweep
     b.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     searchUI();
   }
@@ -1003,6 +1101,7 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
   qnext.onclick = () => go(1);
   qprev.onclick = () => go(-1);
   qclear.onclick = () => { clearSearch(); q.focus(); };
+  $("#empty-clear").onclick = () => { clearSearch(); q.focus(); };
   let timer; q.addEventListener("input", () => { if (kbd) kbd.hidden = q.value.length > 0; qclear.hidden = !q.value.length; clearTimeout(timer); timer = setTimeout(runSearch, 120); });
   q.addEventListener("keydown", (e) => {
     if (e.key === "Escape") { clearSearch(); q.blur(); }
