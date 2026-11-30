@@ -24,7 +24,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logotipo de Nemesis — Resumo de Regras (PT-BR)">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Nemesis Player Aid","inLanguage":"pt-BR","url":"https://jesseqroz.github.io/nemesis-player-aid/"},{"@type":"TechArticle","headline":"Nemesis: Resumo de Regras (PT-BR)","name":"Nemesis: Resumo de Regras (PT-BR) | Player Aid","description":"Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.","inLanguage":"pt-BR","dateModified":"2026-10-23","version":"0.1.0.0","isAccessibleForFree":true,"url":"https://jesseqroz.github.io/nemesis-player-aid/","image":"https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.png","about":{"@type":"Game","name":"Nemesis","publisher":{"@type":"Organization","name":"Awaken Realms"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Nemesis Player Aid","inLanguage":"pt-BR","url":"https://jesseqroz.github.io/nemesis-player-aid/"},{"@type":"TechArticle","headline":"Nemesis: Resumo de Regras (PT-BR)","name":"Nemesis: Resumo de Regras (PT-BR) | Player Aid","description":"Regras de Nemesis em português para consultar durante a partida: exceções, condições e detalhes que o manual não deixa claros. Busca, índice e ícones.","inLanguage":"pt-BR","dateModified":"2026-11-30","version":"0.1.0.0","isAccessibleForFree":true,"url":"https://jesseqroz.github.io/nemesis-player-aid/","image":"https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.png","about":{"@type":"Game","name":"Nemesis","publisher":{"@type":"Organization","name":"Awaken Realms"}}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
@@ -101,16 +101,20 @@ h2, h3, h4, h5 { font-weight: 700; }
 .search:focus-within { background: color-mix(in srgb, var(--bar-line) 10%, transparent); }
 .s-ic { position: absolute; left: .85rem; width: 1rem; height: 1rem; color: var(--muted); pointer-events: none; }
 .search:focus-within .s-ic { color: var(--bar-line); }
-.search input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: var(--fg); font: inherit; font-size: .95rem; }
+.search input { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: var(--fg); font: inherit; font-size: .95rem; font-weight: 700; }
 .search input:focus-visible { outline: none; }
 .search input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
-.search input::placeholder { color: var(--muted); }
+.search input::placeholder { color: var(--muted); font-weight: 400; }
 .s-kbd { font: 500 .72rem/1.4 var(--mono, monospace); color: var(--muted); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 .38rem; margin-right: .4rem; }
-#count { font-size: .8rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; padding: 0 .35rem; }
-#count.none { color: #e0605a; }
-.s-btn { flex: none; width: 1.75rem; height: 1.75rem; padding: 0; border: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
-  background: transparent; color: var(--muted); font-size: .72rem; line-height: 1; }
+/* previous / next / clear: one joined group (no gap), bordered, small radius; dividers only between visible buttons */
+.s-act { flex: none; display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.s-act:not(:has(.s-btn:not([hidden]))) { display: none; }
+.s-btn { flex: none; width: 1.9rem; height: 1.75rem; padding: 0; border: 0; border-radius: 0; display: inline-flex; align-items: center; justify-content: center;
+  background: transparent; color: var(--muted); }
+.s-btn:not([hidden]) ~ .s-btn:not([hidden]) { border-left: 1px solid var(--line); }
+.s-btn svg { width: 1rem; height: 1rem; }
 .s-btn:hover { background: color-mix(in srgb, var(--fg) 10%, transparent); color: var(--fg); }
+.s-btn:focus-visible { outline: 2px solid var(--bar-line); outline-offset: -2px; }
 .blk.cur-hit { outline: 2px solid var(--tone); outline-offset: 4px; border-radius: 4px; }
 button { font: inherit; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 4px; padding: .2rem .5rem; cursor: pointer; }
 button:hover { border-color: var(--bar-line); }
@@ -288,7 +292,6 @@ footer { margin-top: 2rem; font-size: .8rem; color: var(--muted); border-top: 1p
   .s-kbd { display: none; }
   .search { padding-left: 2rem; }
   .s-ic { left: .65rem; }
-  #count { padding: 0 .2rem; font-size: .75rem; }
 }
 @media print {
   .bar, .toc, .back { display: none; }
@@ -407,7 +410,7 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     <a class="logo" href="#" title="Início"><img class="logo-dark" src="assets/nemesis-logotype-i.png" alt="Nemesis" width="600" height="111" fetchpriority="high"><img class="logo-light" src="assets/nemesis-logotype-o.png" alt="Nemesis" width="600" height="111" fetchpriority="high"></a>
   </div>
   <div class="bar-r">
-    <div class="search" role="search"><svg class="s-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input id="q" type="search" placeholder="Buscar regra, Ação, Cômodo, ícone…" autocomplete="off" aria-label="Buscar regra"><kbd class="s-kbd" title="Atalho para buscar">/</kbd><span id="count" aria-live="polite"></span><button type="button" id="qprev" class="s-btn" title="Resultado anterior (Shift+Enter)" aria-label="Resultado anterior" hidden>▲</button><button type="button" id="qnext" class="s-btn" title="Próximo resultado (Enter)" aria-label="Próximo resultado" hidden>▼</button><button type="button" id="qclear" class="s-btn" title="Limpar busca (Esc)" aria-label="Limpar busca" hidden>✕</button></div>
+    <div class="search" role="search"><svg class="s-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><input id="q" type="search" placeholder="Buscar regra, Ação, Cômodo, ícone…" autocomplete="off" aria-label="Buscar regra"><kbd class="s-kbd" title="Atalho para buscar">/</kbd><span id="count" class="sr-only" aria-live="polite"></span><span class="s-act"><button type="button" id="qprev" class="s-btn" title="Resultado anterior (Shift+Enter)" aria-label="Resultado anterior" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg></button><button type="button" id="qnext" class="s-btn" title="Próximo resultado (Enter)" aria-label="Próximo resultado" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" id="qclear" class="s-btn" title="Limpar busca (Esc)" aria-label="Limpar busca" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></span></div>
   </div>
 </header>
 <div class="wrap">
@@ -977,7 +980,7 @@ body.hide-room-special :is(h5.room-special, .room-body.room-special), body.hide-
     empty.hidden = hits > 0;
     searchUI();
   }
-  // ---- search bar: counter "current / total", previous / next result, clear ----
+  // ---- search bar: previous / next result, clear; the counter is read only by screen readers ----
   let hitList = [], cur = -1;
   const qprev = $("#qprev"), qnext = $("#qnext"), qclear = $("#qclear"), kbd = $(".s-kbd");
   function searchUI() {
