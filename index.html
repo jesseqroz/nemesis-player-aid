@@ -6,7 +6,7 @@
 <title>Nemesis: Resumo de Regras e FAQ em Português</title>
 <meta name="description" content="Todas as regras de Nemesis em um só lugar, do turno ao fim de jogo, incluindo os casos que geram dúvida na mesa. Busque qualquer termo em segundos.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="version" content="0.3.0.0">
+<meta name="version" content="0.3.1.0">
 <link rel="canonical" href="https://jesseqroz.github.io/nemesis-player-aid/">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1623">
@@ -30,7 +30,7 @@
 <meta name="twitter:description" content="Todas as regras de Nemesis em um só lugar, do turno ao fim de jogo, incluindo os casos que geram dúvida na mesa. Busque qualquer termo em segundos.">
 <meta name="twitter:image" content="https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg">
 <meta name="twitter:image:alt" content="Arte de Nemesis: uma Intrusora com garras e cauda erguidas, sobre o logotipo NEMESIS em letras brancas">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Nemesis Player Aid","inLanguage":"pt-BR","url":"https://jesseqroz.github.io/nemesis-player-aid/"},{"@type":"TechArticle","headline":"Nemesis: Resumo de Regras (PT-BR)","name":"Nemesis: Resumo de Regras e FAQ em Português","description":"Todas as regras de Nemesis em um só lugar, do turno ao fim de jogo, incluindo os casos que geram dúvida na mesa. Busque qualquer termo em segundos.","inLanguage":"pt-BR","dateModified":"2026-11-30","version":"0.3.0.0","isAccessibleForFree":true,"url":"https://jesseqroz.github.io/nemesis-player-aid/","image":"https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg","about":{"@type":"Game","name":"Nemesis","publisher":{"@type":"Organization","name":"Awaken Realms"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Nemesis Player Aid","inLanguage":"pt-BR","url":"https://jesseqroz.github.io/nemesis-player-aid/"},{"@type":"TechArticle","headline":"Nemesis: Resumo de Regras (PT-BR)","name":"Nemesis: Resumo de Regras e FAQ em Português","description":"Todas as regras de Nemesis em um só lugar, do turno ao fim de jogo, incluindo os casos que geram dúvida na mesa. Busque qualquer termo em segundos.","inLanguage":"pt-BR","dateModified":"2026-11-30","version":"0.3.1.0","isAccessibleForFree":true,"url":"https://jesseqroz.github.io/nemesis-player-aid/","image":"https://jesseqroz.github.io/nemesis-player-aid/assets/og-image.jpg","about":{"@type":"Game","name":"Nemesis","publisher":{"@type":"Organization","name":"Awaken Realms"}}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
@@ -418,7 +418,8 @@ body.board-alt .bv-b { display: none; }
 /* badge at the top of the content while the alternate board is on */
 .board-badge { display: none; align-items: center; flex: none; font-size: .68rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap;
   padding: .12rem .5rem; border-radius: 999px; color: var(--acc2); border: 1px solid color-mix(in srgb, var(--acc2) 60%, transparent); background: color-mix(in srgb, var(--acc2) 12%, transparent); }
-body.board-alt .board-badge-m { display: flex; width: max-content; margin: 1rem auto -12px; }
+/* only on narrow screens (no index column); on wide screens it would sit on the first section border */
+@media (max-width: 900px) { body.board-alt .board-badge-m { display: flex; width: max-content; margin: 1rem auto -12px; } }
 
 /* small screens: the logotype leaves the header and opens the content */
 @media (max-width: 900px) {
@@ -461,7 +462,7 @@ body.board-alt .board-badge-m { display: flex; width: max-content; margin: 1rem 
       <div class="pref pref-board" role="group" aria-labelledby="board-l"><span class="pref-l" id="board-l">Tabuleiro</span><span class="seg"><button type="button" data-board="basic" aria-pressed="true" title="Lado básico do tabuleiro (com a seta vermelha no canto superior esquerdo)">Básico</button><button type="button" data-board="alt" aria-pressed="false" title="Nave com 2 redes de Corredores Técnicos e Áreas de Evacuação fixas. Mais difícil de sobreviver.">Alternativo</button></span></div>
       <div class="pref"><span class="pref-l">Texto</span><button type="button" id="fsm" title="Diminuir fonte" aria-label="Diminuir fonte">A−</button><button type="button" id="fsp" title="Aumentar fonte" aria-label="Aumentar fonte">A+</button></div>
       <div class="pref"><span class="pref-l">Tema</span><button type="button" id="theme" title="Tema" aria-label="Alternar tema"></button></div>
-      <p class="app-version" title="Versão do player aid">v0.3.0.0</p>
+      <p class="app-version" title="Versão do player aid">v0.3.1.0</p>
     </div>
   </nav>
   <main id="conteudo" tabindex="-1">
